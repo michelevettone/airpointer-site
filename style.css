@@ -167,7 +167,7 @@ a { color: inherit; }
 
 .section-head {
   max-width: 760px;
-  margin: 0 auto clamp(40px, 6vw, 64px);
+  margin: 0 auto clamp(32px, 5vw, 48px);
   text-align: center;
 }
 .section-head h2 {
@@ -284,7 +284,7 @@ a { color: inherit; }
 .stage {
   --fan: clamp(118px, 14.5vw, 208px);
   position: relative;
-  height: clamp(420px, 41vw, 580px);
+  height: clamp(380px, 35vw, 500px);
   margin-top: clamp(28px, 4vw, 44px);
   display: flex;
   align-items: center;
@@ -309,7 +309,7 @@ a { color: inherit; }
   position: absolute;
   left: 50%;
   top: 50%;
-  width: clamp(168px, 18.4vw, 258px);
+  width: clamp(140px, 15vw, 210px);
   aspect-ratio: 1320 / 2868;
   margin: 0;
   border-radius: clamp(20px, 2.4vw, 32px);
@@ -349,19 +349,19 @@ a { color: inherit; }
 .device.right .device-float { animation-delay: -4.4s; animation-duration: 9s; }
 
 .devices {
-  --shift: clamp(40px, 10vw, 120px);
+  --shift: clamp(60px, 7vw, 80px);
   position: absolute;
   inset: 0;
   transform: translateX(calc(-1 * var(--shift)));
 }
 
 .watch-hero {
-  --watch-offset: clamp(330px, 37vw, 480px);
+  --watch-offset: clamp(270px, 30vw, 390px);
   position: absolute;
   left: 50%;
   top: 62%;
   z-index: 5;
-  width: clamp(100px, 12vw, 172px);
+  width: clamp(88px, 9vw, 140px);
   margin: 0;
   transform: translate(calc(-50% + var(--watch-offset)), -50%) rotate(-4deg);
 }
@@ -401,7 +401,7 @@ a { color: inherit; }
 
 .modes-section {
   position: relative;
-  padding: clamp(80px, 10vw, 130px) 0;
+  padding: clamp(64px, 8vw, 104px) 0;
   background: var(--bg-soft);
   border-top: 1px solid var(--line-soft);
   border-bottom: 1px solid var(--line-soft);
@@ -427,7 +427,7 @@ a { color: inherit; }
   justify-content: center;
   width: max-content;
   max-width: 100%;
-  margin: 0 auto clamp(40px, 6vw, 64px);
+  margin: 0 auto clamp(32px, 5vw, 48px);
   padding: 4px;
   border-radius: 999px;
   background: rgba(255, 255, 255, .08);
@@ -525,7 +525,7 @@ a { color: inherit; }
 }
 
 .panel-art {
-  width: min(318px, 30vw);
+  width: min(260px, 25vw);
   margin: 0;
   justify-self: center;
   border-radius: 30px;
@@ -556,7 +556,7 @@ a { color: inherit; }
 /* ---------- Presets ---------- */
 
 .presets {
-  padding: clamp(80px, 10vw, 130px) 0;
+  padding: clamp(64px, 8vw, 104px) 0;
   border-top: 1px solid var(--line-soft);
 }
 .presets-inner {
@@ -579,7 +579,7 @@ a { color: inherit; }
 .presets-art {
   margin: 0;
   justify-self: center;
-  width: min(360px, 80%);
+  width: min(300px, 70%);
   padding: 10px;
   border-radius: 46px;
   border: 1px solid rgba(255, 255, 255, .14);
@@ -595,12 +595,12 @@ a { color: inherit; }
 
 @media (max-width: 820px) {
   .presets-inner { grid-template-columns: 1fr; gap: 40px; }
-  .presets-art { width: min(300px, 80%); }
+  .presets-art { width: min(250px, 70%); }
 }
 
 /* ---------- Why / bento ---------- */
 
-.why { padding: clamp(80px, 10vw, 130px) 0; }
+.why { padding: clamp(64px, 8vw, 104px) 0; }
 
 .bento {
   display: grid;
@@ -611,7 +611,7 @@ a { color: inherit; }
 .card {
   grid-column: span 2;
   position: relative;
-  padding: clamp(24px, 3vw, 34px);
+  padding: clamp(20px, 2.5vw, 28px);
   border-radius: var(--radius);
   border: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(255, 255, 255, .065), rgba(255, 255, 255, .022));
@@ -625,7 +625,7 @@ a { color: inherit; }
   grid-template-columns: 1.05fr .95fr;
   gap: clamp(24px, 4vw, 56px);
   align-items: center;
-  min-height: 250px;
+  min-height: 210px;
 }
 
 .card h3 {
@@ -709,7 +709,7 @@ a { color: inherit; }
 .private {
   background: #f5f5f7;
   color: #1d1d1f;
-  padding: clamp(80px, 10vw, 132px) 0;
+  padding: clamp(64px, 8vw, 104px) 0;
 }
 .private-inner { max-width: 980px; }
 .private .eyebrow { color: #0066cc; }
@@ -751,7 +751,7 @@ a { color: inherit; }
 
 /* ---------- Download ---------- */
 
-.download { padding: clamp(80px, 10vw, 132px) 0 clamp(64px, 8vw, 100px); }
+.download { padding: clamp(64px, 8vw, 104px) 0 clamp(52px, 7vw, 80px); }
 
 .os-grid {
   display: grid;
@@ -762,7 +762,7 @@ a { color: inherit; }
 }
 
 .os-card {
-  padding: clamp(28px, 4vw, 42px);
+  padding: clamp(22px, 3vw, 32px);
   border-radius: var(--radius);
   border: 1px solid var(--line);
   background: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .025));
@@ -878,7 +878,7 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 /* ---------- Apple Watch ---------- */
 
 .watch-section {
-  padding: clamp(80px, 10vw, 130px) 0;
+  padding: clamp(64px, 8vw, 104px) 0;
   border-top: 1px solid var(--line-soft);
 }
 
@@ -886,12 +886,12 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: clamp(28px, 5vw, 64px);
-  margin: 0 auto clamp(36px, 5vw, 56px);
+  gap: clamp(24px, 4vw, 48px);
+  margin: 0 auto clamp(28px, 4vw, 44px);
 }
 
 .watch-card {
-  width: min(248px, 72vw);
+  width: min(210px, 64vw);
   margin: 0;
   text-align: center;
 }
@@ -968,8 +968,8 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
   gap: clamp(24px, 4vw, 48px);
   align-items: center;
   max-width: 980px;
-  margin: clamp(36px, 5vw, 56px) auto 0;
-  padding: clamp(24px, 3.5vw, 40px);
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  padding: clamp(20px, 3vw, 32px);
   border-radius: 28px;
   border: 1px solid rgba(10, 132, 255, .28);
   background:
@@ -1077,11 +1077,12 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 @media (max-width: 800px) {
   .nav-links { display: none; }
   .nav-cta { margin-left: auto; }
-  .watch-hero { --watch-offset: clamp(145px, 30vw, 250px); }
+  .watch-hero { --watch-offset: clamp(135px, 28vw, 220px); }
 
   .hero { padding-top: calc(var(--nav-h) + 56px); }
-  .stage { height: 500px; }
-  .device { width: 212px; }
+  .stage { height: 420px; }
+  .device { width: 180px; }
+  .devices { --shift: clamp(40px, 11vw, 100px); }
   .device.left, .device.right { display: none; }
   .stage .glow { width: 130vw; }
 
@@ -1089,7 +1090,7 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
   .panel-copy { max-width: none; text-align: center; justify-self: center; }
   .panel-copy > p { margin-left: auto; margin-right: auto; }
   .ticks { max-width: 320px; margin-left: auto; margin-right: auto; text-align: left; }
-  .panel-art { width: 250px; }
+  .panel-art { width: 210px; }
 
   .zeros { grid-template-columns: 1fr; gap: 26px; }
   .zeros strong { font-size: 52px; }
@@ -1110,8 +1111,8 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 @media (max-width: 520px) {
   .modes-switch label { padding: 8px 13px; font-size: 12.5px; }
   .hero h1 { font-size: clamp(40px, 12vw, 54px); }
-  .stage { height: 460px; }
-  .device { width: 194px; }
+  .stage { height: 380px; }
+  .device { width: 170px; }
   .cta .btn { flex: 1 1 100%; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .footer-brand { grid-column: auto; }
@@ -1124,12 +1125,12 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 
 @media (max-width: 700px) {
   .watch-grid { gap: 32px; }
-  .watch-card { width: min(220px, 72vw); }
+  .watch-card { width: min(190px, 64vw); }
 }
 
 @media (max-width: 520px) {
   .watch-grid { flex-direction: column; align-items: center; }
-  .watch-hero { width: 82px; }
+  .watch-hero { width: 76px; }
   .pro-strip { padding: 24px; border-radius: 24px; }
 }
 
