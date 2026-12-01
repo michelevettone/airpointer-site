@@ -4,15 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — Air Pointer</title>
-<meta name="description" content="Setup, permissions, updates and troubleshooting for Air Pointer.">
+<meta name="description" content="Setup, Apple Watch, Air Pointer Pro, permissions, updates and troubleshooting for Air Pointer.">
 <meta name="theme-color" content="#000000">
-<!-- When the App Store listing is live:
 <meta name="apple-itunes-app" content="app-id=6833520222">
--->
 <link rel="icon" type="image/png" href="/favicon-dark.png" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="/favicon-light.png" media="(prefers-color-scheme: light)">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=20261127b">
+<link rel="stylesheet" href="style.css?v=20261201a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,6 +23,8 @@
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="/#modes">Modes</a>
+      <a href="/#watch">Watch</a>
+      <a href="/#pro">Pro</a>
       <a href="/#presets">Presets</a>
       <a href="/#why">Why Air Pointer</a>
       <a href="/support">Support</a>
@@ -45,8 +45,21 @@
   </ol>
   <p>The Mac app lives in the menu bar (cursor icon); the Windows app in the tray. On a Mac with a notch, the island shows the same controls.</p>
 
+  <h2>Apple Watch</h2>
+  <p>Install Air Pointer on the watch from the <strong>Watch</strong> app on the iPhone. Open the watch app and tap <strong>Sync with iPhone</strong>: the iPhone must be open and already paired with the computer. After the handoff, close the iPhone app; the receiver accepts one central at a time.</p>
+  <p><strong>Present</strong> on the watch is free: Back, Next, Black and Esc. <strong>Aim</strong> is part of Air Pointer Pro: point the watch at the screen, tap to click, hold to drag. Turn the Digital Crown to scroll. The watch talks directly to the computer over Bluetooth; the iPhone is only needed to pair and to buy Pro.</p>
+  <p>When the computer pauses while you are in Aim, the Center button turns yellow and becomes <strong>Resume</strong>; tap it to resume. Present keeps its four keys and has no Center button.</p>
+  <p>The watch screen sleeps with watchOS. For longer sessions, set <strong>Display &amp; Brightness › Wake Duration</strong> to 70 seconds and <strong>General › Return to Clock › Air Pointer</strong> to 1 hour. If the watch locks when you move your wrist, turn off <strong>Wrist Detection</strong> in the Watch app on the iPhone.</p>
+  <p>In the watch <strong>…</strong> menu you can adjust Aim sensitivity and Scroll sensitivity separately from the iPhone.</p>
+
+  <h2>Air Pointer Pro</h2>
+  <p>Air Pointer is free with <strong>2 computers</strong> and <strong>3 presets per computer</strong>, and Present on the watch. <strong>Air Pointer Pro</strong> is a one-time in-app purchase that unlocks <strong>Aim on Apple Watch</strong>, unlimited computers and unlimited presets. The App Store shows your local price; there is no subscription.</p>
+  <p>Buy it on the iPhone in <strong>Settings (gear) › Air Pointer Pro</strong>. <strong>Restore Purchases</strong> is on the same page. On the watch, open the Aim tab and tap <strong>Check Again</strong>.</p>
+  <p>Computers and presets already above the free limits are kept; only adding more asks for Pro.</p>
+
   <h2>Names and several computers</h2>
   <p>Under <strong>Settings › This iPhone</strong> you can choose the name the computer shows for this phone. Each computer keeps its own presets, key order, hidden keys and custom shortcuts; switching computer in <strong>Computers</strong> switches its presets too.</p>
+  <p>The free plan pairs 2 computers. Pro removes the limit; the computers you already paired are kept.</p>
 
   <h2>Keys and shortcuts</h2>
   <p><strong>Settings › Keys</strong> reorders the active preset, hides the keys you don't use and adds your own: press the shortcut on the computer, then give it a name and an icon. Custom keys belong to the computer they were captured on.</p>
@@ -54,6 +67,7 @@
   <h2>Presets and pages</h2>
   <p><strong>Settings › Keys</strong> keeps named presets for each computer. Each preset has its own order and hidden keys. Pick one from the presets menu in the header of the keys screens; add, rename or delete them in Settings. An app can be linked to one preset at a time.</p>
   <p>When the keys pad is full, swipe left or right to move between pages. The dots below show the current page.</p>
+  <p>The free plan includes 3 presets per computer. Pro removes the limit; existing presets are kept.</p>
 
   <h2>Automatic presets</h2>
   <p>In <strong>Settings › Keys</strong>, turn on <strong>Automatic presets</strong>. Open a preset’s <strong>…</strong> menu and choose <strong>Link &lt;app&gt;</strong> for the app currently in the foreground; do it once for each app you use. When you switch apps on the computer, the phone switches to the linked preset.</p>
@@ -79,10 +93,28 @@
   <p>They are posted through System Events. The first time, macOS asks “Air Pointer wants to control System Events”: allow it. If you denied it, re-enable it in System Settings › Privacy &amp; Security › Automation.</p>
 
   <h3>The app pauses by itself.</h3>
-  <p>It pauses when you use the computer's own mouse or trackpad, and when the phone app goes to the background. Press Resume on the phone, in the menu bar, or in the island.</p>
+  <p>It pauses when you use the computer's own mouse or trackpad, and when the phone app goes to the background. Press Resume on the phone, in the menu bar, or in the island. On the watch, Aim's Center button becomes Resume.</p>
 
   <h3>The phone must stay open.</h3>
   <p>iOS suspends motion updates in the background, so keep Air Pointer in the foreground. The screen stays on by itself while the app is open.</p>
+
+  <h3>Aim on the watch is locked.</h3>
+  <p>Aim on Apple Watch is part of Air Pointer Pro. Buy or restore it on the iPhone, then open the Aim tab on the watch and tap <strong>Check Again</strong>.</p>
+
+  <h3>Does the watch need the iPhone?</h3>
+  <p>Only to hand over the pairing and to buy Pro. After the sync the watch talks directly to the computer over Bluetooth. Close the iPhone app while you use the watch: the receiver accepts one central at a time.</p>
+
+  <h3>The watch screen turns off.</h3>
+  <p>watchOS sleeps third-party apps with the screen. Set Wake Duration to 70 seconds and Return to Clock to 1 hour, as above. The app reconnects when you raise the watch.</p>
+
+  <h3>The watch shows a yellow Resume.</h3>
+  <p>The computer is paused, usually because its own mouse was used. Tap Resume in Aim to take over again. The four Present keys keep working while the pointer is paused.</p>
+
+  <h3>How do I restore Air Pointer Pro?</h3>
+  <p>On the iPhone: Settings (gear) › Air Pointer Pro › Restore Purchases. Then open the Aim tab on the watch and tap Check Again. The purchase is tied to the Apple Account used in the App Store.</p>
+
+  <h3>Why only 2 computers and 3 presets?</h3>
+  <p>That is the free plan. Pro removes both limits. Computers and presets already above the limits are kept; only adding more asks for Pro.</p>
 
   <h3>Where is the companion app?</h3>
   <p>Mac: <a href="https://github.com/michelevettone/airpointer-download/releases/latest">github.com/michelevettone/airpointer-download/releases/latest</a><br>
@@ -96,11 +128,13 @@
   <div class="shell footer-grid">
     <div class="footer-brand">
       <img src="icon-512.png" alt="" width="34" height="34">
-      <p><strong>Air Pointer</strong><br>A pointer for Mac and PC, from your iPhone.</p>
+      <p><strong>Air Pointer</strong><br>A pointer for Mac and PC, from your iPhone and Apple Watch.</p>
     </div>
     <nav aria-label="Product">
       <p class="footer-title">Product</p>
       <a href="/#modes">Modes</a>
+      <a href="/#watch">Watch</a>
+      <a href="/#pro">Pro</a>
       <a href="/#presets">Presets</a>
       <a href="/#why">Why Air Pointer</a>
       <a href="/#download">Download</a>

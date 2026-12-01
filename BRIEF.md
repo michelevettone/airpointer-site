@@ -5,15 +5,16 @@ for anyone (human or agent) working on it.
 
 ## What it is
 
-Air Pointer turns an iPhone into a pointer for a Mac or PC over Bluetooth: aim, trackpad, keyboard,
-present mode. No account, no cloud, no tracking. The site has three pages: the product landing, the
-privacy policy, the support page.
+Air Pointer turns an iPhone, iPhone Duo or Apple Watch into a pointer for a Mac or PC over Bluetooth:
+aim, trackpad, keyboard, present mode. No account, no cloud, no tracking. The site has three pages:
+the product landing, the privacy policy, the support page.
 
 ## Current release state
 
-The App Store listing (`id 6833520222`, <https://apps.apple.com/app/id6833520222>) is live with 1.1.0.
-The free Mac companion is on GitHub Releases and the Windows one on the Microsoft Store; both are
-updated to 1.1.14. Neither receiver is distributed through TestFlight.
+The App Store listing (`id 6833520222`, <https://apps.apple.com/app/id6833520222>) is live with 1.2.0:
+Air Pointer Pro (one-time in-app purchase) and the Apple Watch app (Aim Pro, Present free). The free
+Mac companion is on GitHub Releases and the Windows one on the Microsoft Store. Neither receiver is
+distributed through TestFlight.
 
 ## Audience
 
@@ -42,13 +43,16 @@ Not a developer audience. Not a place for feature lists longer than a screen.
   in `michelevettone/airpointer`, 1320×2868 (iPhone) and 2007×2853 (Duo), seven/nine per locale
 - Site screenshots: `assets/aim.png`, `trackpad.png`, `keyboard.png`, `present.png`, `keys.png` —
   raw app screens from `AppStore/screens-source/iphone/en/`
+- Watch screenshots: `assets/watch-present.png`, `watch-aim.png`, `watch-pro.png` — raw watch
+  screens from `AppStore/screens-source/watch/en/` (416×496)
 - Demo video: `AppStore/demo.mp4` in the same repo (not used on the site yet)
 
 ## Copy
 
 The source of truth for the English product text is `AppStore/metadata.md` in
-`michelevettone/airpointer` (description, keywords, promotional text, review notes). The 13 localized
-listings live in `AppStore/localized/`.
+`michelevettone/airpointer` (description, keywords, promotional text, review notes). The watch and
+Air Pointer Pro copy is in `AppStore/Pro-release.md`; the 13 localized listings live in
+`AppStore/localized/`.
 
 Do not invent claims. Everything the site says must be true of the app: free companion app, Bluetooth
 only, no account, no data collected.
@@ -56,7 +60,8 @@ only, no account, no data collected.
 - The app keeps the screen awake while it is in the foreground. Never tell users to keep the screen
   on or unlocked; the only requirement is that Air Pointer stays in the foreground.
 - The app is live on the App Store: use the official App Store badge and link; the `apple-itunes-app`
-  smart banner is enabled on all three pages.
+  smart banner is enabled on all three pages. The app is free; Pro is a one-time in-app purchase
+  bought inside the iPhone app, and the watch app is installed from the Watch app.
 
 ## Deploy
 
