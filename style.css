@@ -348,6 +348,17 @@ a { color: inherit; }
 .device.left .device-float { animation-delay: -2.6s; animation-duration: 8s; }
 .device.right .device-float { animation-delay: -4.4s; animation-duration: 9s; }
 
+.watch-hero {
+  position: absolute;
+  left: 50%;
+  top: 72%;
+  z-index: 5;
+  width: clamp(92px, 9.5vw, 138px);
+  margin: 0;
+  transform: translate(-50%, -50%) rotate(-4deg);
+}
+.watch-hero .watch-device { width: 100%; }
+
 @keyframes bob {
   from { transform: translateY(-5px); }
   to { transform: translateY(6px); }
@@ -1052,6 +1063,7 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 
 @media (max-width: 800px) {
   .nav-links { display: none; }
+  .watch-hero { width: 94px; left: 72%; top: 76%; }
   .nav-cta { margin-left: auto; }
 
   .hero { padding-top: calc(var(--nav-h) + 56px); }
@@ -1083,6 +1095,7 @@ footer a:hover { color: var(--fg); text-decoration: underline; text-underline-of
 }
 
 @media (max-width: 520px) {
+  .watch-hero { width: 82px; left: 72%; top: 78%; }
   .modes-switch label { padding: 8px 13px; font-size: 12.5px; }
   .hero h1 { font-size: clamp(40px, 12vw, 54px); }
   .stage { height: 460px; }
