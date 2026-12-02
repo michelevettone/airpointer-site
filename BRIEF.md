@@ -11,7 +11,7 @@ the product landing, the privacy policy, the support page.
 
 ## Current release state
 
-The App Store listing (`id 6833520222`, <https://apps.apple.com/app/id6833520222>) is live with 1.2.0:
+The App Store listing (`id 6833520222`, <https://apps.apple.com/app/id6833520222>) is live with 1.2.1:
 Air Pointer Pro (one-time in-app purchase) and the Apple Watch app (Aim Pro, Present free). The free
 Mac companion is on GitHub Releases and the Windows one on the Microsoft Store. Neither receiver is
 distributed through TestFlight.
