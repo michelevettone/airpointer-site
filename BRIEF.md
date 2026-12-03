@@ -84,9 +84,10 @@ branches become preview URLs. There is no build step. A manual
   `https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us`.
 - **Clean URLs.** Cloudflare serves `/privacy` and `/support` from `privacy.html` and `support.html`.
   A local `python3 -m http.server` needs `/privacy.html` and `/support.html` directly.
-- **No scripts in the repo.** The mode switcher is a CSS-only radio group; scroll reveals are CSS
-  scroll timelines with a static fallback. Never add JavaScript or third-party script tags. Cloudflare
-  Web Analytics is enabled in the dashboard and injected at the edge, so no analytics code lives here.
+- **One script: the Cloudflare Web Analytics beacon.** The mode switcher is a CSS-only radio group;
+  scroll reveals are CSS scroll timelines with a static fallback. Never add other JavaScript or
+  third-party scripts. The beacon snippet (token `e6f45c9d…`) is the last line before `</body>` in all
+  six pages; automatic injection does not run for this project, so keep the snippet in the files.
 - **Download counters.** Every download CTA points at `/download-ios`, `/download-mac` or
   `/download-windows`; those pages wait one second, then redirect. Each hit is an ordinary page view
   in Cloudflare Web Analytics, which is how clicks per destination are counted. Keep the destination
@@ -97,4 +98,5 @@ branches become preview URLs. There is no build step. A manual
 ## Current structure
 
 `index.html` (landing), `privacy.html`, `support.html`, `style.css`, the three `download-*.html`
-redirect pages, favicons, `assets/` with the five screenshots. No JavaScript.
+redirect pages, `404.html`, favicons, `assets/` with the five screenshots. No JavaScript apart from
+the Cloudflare analytics beacon.
