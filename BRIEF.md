@@ -31,9 +31,9 @@ Not a developer audience. Not a place for feature lists longer than a screen.
 |---|---|
 | `/privacy` and `/support` paths | They are hardcoded in the iPhone app (`Config.swift`) and in App Store Connect |
 | Static HTML/CSS, no JavaScript, no framework, no build step | Push to `main`: Cloudflare Pages deploys automatically |
-| No cookies, no analytics, no third-party scripts | The product's whole claim is "no tracking"; it also avoids a cookie banner |
+| No cookies, no tracking, no personal data; only Cloudflare's aggregate, cookieless Web Analytics | The product's whole claim is "no tracking"; aggregate metrics still avoid a cookie banner |
 | English only | The app is localized, the site is not |
-| Download links point to `releases/latest/download/…` | The asset names are a contract |
+| Download destinations point to `releases/latest/download/…` (now inside `download-mac.html`) | The asset names are a contract |
 
 ## Assets
 
@@ -84,10 +84,17 @@ branches become preview URLs. There is no build step. A manual
   `https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us`.
 - **Clean URLs.** Cloudflare serves `/privacy` and `/support` from `privacy.html` and `support.html`.
   A local `python3 -m http.server` needs `/privacy.html` and `/support.html` directly.
-- **No scripts.** The mode switcher is a CSS-only radio group; scroll reveals are CSS scroll timelines
-  with a static fallback. Do not add JavaScript or third-party scripts.
+- **No scripts in the repo.** The mode switcher is a CSS-only radio group; scroll reveals are CSS
+  scroll timelines with a static fallback. Never add JavaScript or third-party script tags. Cloudflare
+  Web Analytics is enabled in the dashboard and injected at the edge, so no analytics code lives here.
+- **Download counters.** Every download CTA points at `/download-ios`, `/download-mac` or
+  `/download-windows`; those pages wait one second, then redirect. Each hit is an ordinary page view
+  in Cloudflare Web Analytics, which is how clicks per destination are counted. Keep the destination
+  URLs in those files in sync with the releases. The one-second delay lets the analytics beacon send
+  before the redirect; do not set it to 0. The iOS smart banner opens the App Store directly and is
+  not counted.
 
 ## Current structure
 
-`index.html` (landing), `privacy.html`, `support.html`, `style.css`, favicons, `assets/` with the five
-screenshots. No JavaScript.
+`index.html` (landing), `privacy.html`, `support.html`, `style.css`, the three `download-*.html`
+redirect pages, favicons, `assets/` with the five screenshots. No JavaScript.
